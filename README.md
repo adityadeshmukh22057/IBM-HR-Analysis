@@ -90,8 +90,8 @@ This dashboard helps HR teams to:
 ---
 
 ## 📸 Dashboard Preview
-![IBM HR DASHBOARD](<img width="1339" height="736" alt="Screenshot 2026-03-19 010631" src="https://github.com/user-attachments/assets/97d3b9f6-3d47-4370-8a41-bad3e44d8d76" />
-)
+![IBM HR DASHBOARD]()<img width="1339" height="736" alt="Screenshot 2026-03-19 010631" src="https://github.com/user-attachments/assets/319a3472-3841-44f3-8007-6468ec5636e4" />
+
 
 ---
 
